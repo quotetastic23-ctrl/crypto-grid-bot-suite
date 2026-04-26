@@ -1,0 +1,35 @@
+{
+  "mode": "paper",
+  "balance": 1000.0,
+  "leverage": 4,
+  "symbols": [
+    "DOGE/USDT:USDT",
+    "WIF/USDT:USDT",
+    "SHIB1000/USDT:USDT",
+    "1000PEPE/USDT:USDT",
+    "1000BONK/USDT:USDT"
+  ],
+  "grid": {
+    "num_grids": 14,
+    "auto_range": true,
+    "range_period": "1h",
+    "range_lookback": 50,
+    "range_multiplier": 1.0,
+    "order_size_pct": 0.04,
+    "rebalance_interval": 3600,
+    "atr_period": 14,
+    "atr_spacing_mult": 0.5
+  },
+  "risk": {
+    "max_daily_loss": 35.0,
+    "max_drawdown_pct": 25.0,
+    "stop_loss_pct": 10.0
+  },
+  "fees": {
+    "taker_fee_pct": 0.055,
+    "slippage_pct": 0.03
+  },
+  "scan_interval": 5,
+  "bybit_api_key": "",
+  "bybit_api_secret": ""
+}

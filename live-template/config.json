@@ -1,0 +1,26 @@
+{
+  "mode": "paper",
+  "balance": 1000.0,
+  "leverage": 3,
+  "symbols": [
+    "WIF/USDT:USDT",
+    "DOGE/USDT:USDT"
+  ],
+  "grid": {
+    "num_grids": 7,
+    "auto_range": true,
+    "range_period": "4h",
+    "range_lookback": 50,
+    "range_multiplier": 0.7,
+    "order_size_pct": 0.05,
+    "rebalance_interval": 14400
+  },
+  "risk": {
+    "max_daily_loss": 12.0,
+    "max_drawdown_pct": 20.0,
+    "stop_loss_pct": 5.0
+  },
+  "scan_interval": 5,
+  "bybit_api_key": "",
+  "bybit_api_secret": ""
+}

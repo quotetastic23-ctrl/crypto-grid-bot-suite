@@ -1,0 +1,35 @@
+{
+  "mode": "paper",
+  "balance": 1000.0,
+  "leverage": 4,
+  "symbols": [
+    "SOL/USDT:USDT",
+    "LINK/USDT:USDT",
+    "AVAX/USDT:USDT",
+    "DOT/USDT:USDT",
+    "ATOM/USDT:USDT"
+  ],
+  "grid": {
+    "num_grids": 12,
+    "auto_range": false,
+    "range_period": "1h",
+    "range_lookback": 60,
+    "range_multiplier": 1.0,
+    "order_size_pct": 0.04,
+    "rebalance_interval": 3600,
+    "bb_period": 20,
+    "bb_std": 2.0
+  },
+  "risk": {
+    "max_daily_loss": 30.0,
+    "max_drawdown_pct": 20.0,
+    "stop_loss_pct": 8.0
+  },
+  "fees": {
+    "taker_fee_pct": 0.055,
+    "slippage_pct": 0.03
+  },
+  "scan_interval": 5,
+  "bybit_api_key": "",
+  "bybit_api_secret": ""
+}

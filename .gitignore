@@ -1,0 +1,31 @@
+# Sensitive — NEVER commit
+*.env
+.env
+**/data/
+**/state/
+
+# API keys (extra safety)
+**/config.local.json
+**/secrets.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Backups
+*.backup_*
+*.bak

@@ -1,0 +1,38 @@
+MIT License
+
+Copyright (c) 2026 lowkeyalpha
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+ADDITIONAL DISCLAIMER FOR FINANCIAL/TRADING SOFTWARE:
+
+This software is intended for educational and research purposes only and does
+not constitute financial, investment, legal, or tax advice. Cryptocurrency
+trading carries substantial risk of total loss. Past performance, including
+paper-mode simulation results, does not predict future live trading outcomes.
+
+You alone are responsible for:
+- All trading decisions made using this software
+- Securing your API credentials
+- Compliance with applicable laws and regulations in your jurisdiction
+- Tax reporting of any gains or losses
+- Determining whether algorithmic trading is permitted where you reside
+
+The authors and contributors accept no liability for trading losses or any
+other damages arising from the use of this software.

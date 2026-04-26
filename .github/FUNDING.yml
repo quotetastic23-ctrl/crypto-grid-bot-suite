@@ -1,0 +1,7 @@
+# File location in repo: .github/FUNDING.yml
+# This enables the "Sponsor" button on your GitHub repo.
+
+github: [quotetastic23-ctrl]              # Your GitHub Sponsors handle
+ko_fi: quotetastic23-ctrl                 # Optional: ko-fi.com/quotetastic23-ctrl
+buy_me_a_coffee: quotetastic23-ctrl       # Optional: buymeacoffee.com/quotetastic23-ctrl
+custom: ['https://www.paypal.me/quotetastic23-ctrl']   # Optional: PayPal direct

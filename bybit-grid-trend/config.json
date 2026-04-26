@@ -1,0 +1,36 @@
+{
+  "mode": "paper",
+  "balance": 1000.0,
+  "leverage": 4,
+  "symbols": [
+    "SUI/USDT:USDT",
+    "ARB/USDT:USDT",
+    "OP/USDT:USDT",
+    "APT/USDT:USDT",
+    "INJ/USDT:USDT"
+  ],
+  "grid": {
+    "num_grids": 14,
+    "auto_range": true,
+    "range_period": "1h",
+    "range_lookback": 80,
+    "range_multiplier": 0.7,
+    "order_size_pct": 0.04,
+    "rebalance_interval": 7200,
+    "ema_period": 20,
+    "trend_bias_max": 0.7,
+    "trend_threshold_pct": 0.3
+  },
+  "risk": {
+    "max_daily_loss": 30.0,
+    "max_drawdown_pct": 20.0,
+    "stop_loss_pct": 10.0
+  },
+  "fees": {
+    "taker_fee_pct": 0.055,
+    "slippage_pct": 0.03
+  },
+  "scan_interval": 5,
+  "bybit_api_key": "",
+  "bybit_api_secret": ""
+}
